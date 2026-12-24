@@ -1,6 +1,6 @@
 # Alex Maskovyak
 
-**CTO & Co-founder @ [Peerlogic](https://github.com/peerlogictech) · Software Engineer · Systems Architect**
+**CTO & Co-founder @ [Peerlogic](https://www.peerlogic.com/) · Software Engineer · Systems Architect**
 
 I build systems. I care about how they're built, how they behave when things go wrong, and whether they actually make life better for the people using them.
 
@@ -69,7 +69,7 @@ Some of my early interests in parallelism, networking, and simulation are still 
 
 [Parallel Game of Life](https://github.com/AlexMaskovyak/parallelgameoflife) · [Energy-aware routing](https://github.com/AlexMaskovyak/energyawareroutinges) · [Network simulation](https://github.com/AlexMaskovyak/hardware-varying-network-simulator)
 
-Most of my recent engineering work lives in production repositories at Peerlogic.
+Most of my recent engineering work lives in production repositories at [Peerlogic](https://github.com/peerlogictech).
 
 ## Outside the code
 
@@ -81,6 +81,6 @@ I like doing hard things. I like understanding things. And I like building thing
 
 ---
 
-[![Peerlogic](https://img.shields.io/badge/Peerlogic-Co--founder%20%26%20CTO-6D28D9?style=for-the-badge)](https://github.com/peerlogictech)
+[![Peerlogic](https://img.shields.io/badge/Peerlogic-Co--founder%20%26%20CTO-6D28D9?style=for-the-badge)](https://www.peerlogic.com/)
 [![About me](https://img.shields.io/badge/About%20me-334155?style=for-the-badge)](https://about.me/alexander.maskovyak)
-[![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AlexMaskovyak?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AlexMaskovyak)
