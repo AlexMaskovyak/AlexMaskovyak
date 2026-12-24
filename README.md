@@ -18,6 +18,33 @@ I'm a hands-on CTO. I still write code. I design the systems, build them, review
 | 🏗️ **Distributed systems** | Event-driven architectures, asynchronous processing, APIs, data platforms, and the abstractions that keep complex systems understandable. |
 | 🛡️ **Production engineering** | Security, observability, cloud infrastructure, reliability, automation, release engineering, and recovery. Software doesn't end at the pull request. |
 
+## How I think about engineering
+
+- **Abstraction is a means of understanding.** Good names, clear boundaries, and well-shaped code allow us to reason about more than we could otherwise hold in our heads.
+- **Ownership is end-to-end.** If I build a system, I also care about how it's tested, secured, deployed, operated, and recovered.
+- **Automation is leverage.** I'm fascinated by the problem of turning individual expertise into repeatable capabilities, and by what a single engineer can accomplish with well-orchestrated AI agents.
+- **Understand before you optimize.** I want to know why something works, why it doesn't, and what the real constraints are.
+
+## Earlier work
+
+Some of my early interests in parallelism, networking, and simulation are still represented in public repositories here:
+
+[Parallel Game of Life](https://github.com/AlexMaskovyak/parallelgameoflife) · [Energy-aware routing](https://github.com/AlexMaskovyak/energyawareroutinges) · [Network simulation](https://github.com/AlexMaskovyak/hardware-varying-network-simulator)
+
+Most of my recent engineering work lives in production repositories at [Peerlogic](https://github.com/peerlogictech).
+
+## Beyond software
+
+I live in Seattle, have a soft spot for the Sonoran Desert, and have a home lab that is itself a distributed systems problem.
+
+I can't help myself, I also build in the physical world. [The Purple Saguaro](https://www.airbnb.com/rooms/51633060) is a vacation rental in Old Town Scottsdale that we renovated and operate involving all the same engineering challenges of design, automation, operations, and hospitality.
+
+I love science fiction, particularly stories about human agency, responsibility, and what we do with the power we acquire. I'm also supervised by two tabby cats, Sputnik and Cosmo, who take an active interest in my keyboard.
+
+I like doing hard things. I like understanding things. And I like building things with the people I love.
+
+---
+
 ## My toolbox
 
 **Languages & application development**
@@ -55,29 +82,6 @@ I'm a hands-on CTO. I still write code. I design the systems, build them, review
 ![Pub/Sub](https://img.shields.io/badge/Pub%2FSub-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-## How I think about engineering
-
-- **Abstraction is a means of understanding.** Good names, clear boundaries, and well-shaped code allow us to reason about more than we could otherwise hold in our heads.
-- **Ownership is end-to-end.** If I build a system, I also care about how it's tested, secured, deployed, operated, and recovered.
-- **Automation is leverage.** I'm fascinated by the problem of turning individual expertise into repeatable capabilities, and by what a single engineer can accomplish with well-orchestrated AI agents.
-- **Understand before you optimize.** I want to know why something works, why it doesn't, and what the real constraints are.
-
-## Earlier work
-
-Some of my early interests in parallelism, networking, and simulation are still represented in public repositories here:
-
-[Parallel Game of Life](https://github.com/AlexMaskovyak/parallelgameoflife) · [Energy-aware routing](https://github.com/AlexMaskovyak/energyawareroutinges) · [Network simulation](https://github.com/AlexMaskovyak/hardware-varying-network-simulator)
-
-Most of my recent engineering work lives in production repositories at [Peerlogic](https://github.com/peerlogictech).
-
-## Outside the code
-
-I live in Seattle, have a soft spot for the Sonoran Desert, and have a home lab that is itself a distributed systems problem.
-
-I love science fiction, particularly stories about human agency, responsibility, and what we do with the power we acquire. I'm also supervised by two tabby cats, Sputnik and Cosmo, who take an active interest in my keyboard.
-
-I like doing hard things. I like understanding things. And I like building things with the people I love.
 
 ---
 
